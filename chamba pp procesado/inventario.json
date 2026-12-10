@@ -1,0 +1,191 @@
+[
+  {
+    "tipo": "PDF",
+    "nombre": "1_ GII-GTOA-ET-MA-XX-003-5.pdf",
+    "paginas": 11,
+    "caracteres": 36375,
+    "paginas_bajo_texto": [],
+    "markdown": "01_documento.pdf.md"
+  },
+  {
+    "tipo": "PDF",
+    "nombre": "2_ GII-GTOA-GG-IN-XX-003-10.pdf",
+    "paginas": 6,
+    "caracteres": 15114,
+    "paginas_bajo_texto": [],
+    "markdown": "02_documento.pdf.md"
+  },
+  {
+    "tipo": "PDF",
+    "nombre": "3_ GII-GTOA-ET-MA-XX-008-1.pdf",
+    "paginas": 351,
+    "caracteres": 961796,
+    "paginas_bajo_texto": [],
+    "markdown": "03_documento.pdf.md"
+  },
+  {
+    "tipo": "PDF",
+    "nombre": "4_ GII-GTOA–ET-MA-XX-006-4.pdf",
+    "paginas": 17,
+    "caracteres": 59870,
+    "paginas_bajo_texto": [],
+    "markdown": "04_documento.pdf.md"
+  },
+  {
+    "tipo": "PDF",
+    "nombre": "5_ GII-GTOA-ET-MA-XX-007-4.pdf",
+    "paginas": 7,
+    "caracteres": 45573,
+    "paginas_bajo_texto": [],
+    "markdown": "05_documento.pdf.md"
+  },
+  {
+    "tipo": "PDF",
+    "nombre": "6_ M-SOFC-GII-SG-OA-001-00.pdf",
+    "paginas": 45,
+    "caracteres": 158265,
+    "paginas_bajo_texto": [],
+    "markdown": "06_documento.pdf.md"
+  },
+  {
+    "tipo": "PDF",
+    "nombre": "7_ GII-GTOA-PA-PI-XX-001-1 ETAPA 1 - PIR.pdf",
+    "paginas": 37,
+    "caracteres": 113431,
+    "paginas_bajo_texto": [],
+    "markdown": "07_documento.pdf.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  },
+  {
+    "tipo": "XLSX",
+    "nombre": "GII-GTOA-PA-PI-XX-002-2 ETAPA 2 - PIR.xlsx",
+    "hojas": 19,
+    "celdas_no_vacias": 12422,
+    "markdown": "08_planilla.xlsx.md"
+  }
+]

@@ -1,0 +1,13 @@
+# Credenciales y configuración local
+.env
+.env.*
+!.env.example
+*.local.md
+secrets/
+private/
+
+# Archivos temporales
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
