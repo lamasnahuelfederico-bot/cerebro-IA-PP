@@ -4,6 +4,13 @@ Usá este archivo para cambios de trabajo y proyectos de aplicaciones de oficina
 
 ## Historial
 
+### 2026-12-10 — Se publica el Cerebro IA en GitHub
+
+- **Motivo:** pedido del usuario de subir el contenido de la carpeta actual al repositorio `cerebro-IA-PP`.
+- **Cambio:** se inicializó Git en `C:\Users\NAHUEL\Documents\cerebro IA` y se subió el contenido completo (559 archivos, aproximadamente 118,42 MB) a la rama `main` de [lamasnahuelfederico-bot/cerebro-IA-PP](https://github.com/lamasnahuelfederico-bot/cerebro-IA-PP). El repositorio es privado. Se agregó el remoto `origin` y se usó el correo noreply de GitHub para respetar la privacidad del correo del autor.
+- **Comprobaciones:** Gitleaks no detectó secretos en el escaneo de directorio. GitHub confirmó el archivo `README.md` y la rama remota quedó alineada con el commit `4de5a8a3e48240c5b2f87fcb8b76beb72368869d`; el árbol local quedó limpio.
+- **Alcance:** se versionó la carpeta actual, incluidos sus documentos procesados y renders; no se modificó `C:\Users\NAHUEL\Documents\pp`.
+
 ### 2026-12-10 — Se prepara flujo de PDFs y perfil de redacción para Office
 
 - **Motivo:** facilitar la lectura de varios PDFs en un chat posterior y permitir que el agente tome como referencia el estilo de textos del usuario.

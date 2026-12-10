@@ -4,6 +4,7 @@ Registro breve para que cualquier IA entienda qué se agregó al cerebro y encue
 
 | Fecha | Área | Resumen | Detalle |
 |---|---|---|---|
+| 2026-12-10 | GitHub y PP | Publicado el contenido del Cerebro IA en el repositorio privado `cerebro-IA-PP`; rama `main`, 559 archivos, Gitleaks sin hallazgos. | [Conexión PP](../02-conexiones/proyectos.md#pp) · [Registro PP](detalle-pp.md) |
 | 2026-12-09 | Finanzas y Office | Evaluados los plugins financieros de Anthropic (solo Claude) y MROffice, trasladado a MRNote. MRNote ofrece MCP con escritura de documentos; quedó como candidato sin instalar. | [Evaluación Office](../03-catalogo/repositorios/office-y-documentos.md) · [Evaluación financiera](../03-catalogo/repositorios/finanzas-y-trading.md) · [Registro](detalle-skills.md) |
 | 2026-12-09 | Skills de programación | Evaluado ECC para Codex: skills, MCP de Chrome DevTools y hook SessionStart. La instalación quedó pendiente: el revisor automático rechazó el hook persistente y MCP. | [Ficha ECC](../03-catalogo/repositorios/desarrollo-y-seguridad.md#ecc) · [Registro detallado](detalle-skills.md) |
 | 2026-12-09 | Diseño Obsidian del Cerebro | Evaluados ocho repositorios. Propuestas: esquema común de notas, captura con revisión y procedencia, y puentes trazables; no se instaló nada. | [Evaluación del ecosistema](../03-catalogo/obsidian-ecosistema.md) · [Registro](detalle-skills.md) |

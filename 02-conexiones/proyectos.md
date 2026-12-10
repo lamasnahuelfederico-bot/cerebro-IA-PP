@@ -17,7 +17,7 @@ Estas son referencias a carpetas existentes; el cerebro no las copia ni las reor
 
 - Ruta: `C:\Users\NAHUEL\Documents\pp`
 - Uso indicado por el usuario: trabajo y proyectos relacionados con aplicaciones de oficina.
-- Estado al crear esta conexión: carpeta vacía.
+- Repositorio GitHub privado vinculado al Cerebro IA PP: [lamasnahuelfederico-bot/cerebro-IA-PP](https://github.com/lamasnahuelfederico-bot/cerebro-IA-PP), rama `main`. Guarda una copia del contenido de `C:\Users\NAHUEL\Documents\cerebro IA`; el directorio PP y sus documentos de trabajo son una ubicación aparte.
 - Cuando se agreguen proyectos, registrar aquí sus nombres y rutas. No asumir aplicaciones ni estructura hasta que existan.
 - Para registrar cambios de trabajo u Office, usar `05-registro/detalle-pp.md`.
 
