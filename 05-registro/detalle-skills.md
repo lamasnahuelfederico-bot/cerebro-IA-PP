@@ -7,7 +7,7 @@ Este registro explica las incorporaciones y cambios. El catálogo indica qué ex
 - **Motivo:** el usuario pidió que al clonar el repositorio en otra computadora también estén disponibles las skills, no solo sus nombres en el catálogo.
 - **Cambio:** se copiaron `frontend-design`, `humanizer` y `markdown-converter` a `.agents/skills/`, conservando archivos auxiliares y licencias Apache-2.0, MIT y CC0, respectivamente. Se actualizaron los catálogos para distinguir el contenido portable de las skills propias de una instalación de Codex.
 - **Límite:** `self-improvement` no se copió porque su repositorio fuente no publica licencia de redistribución. Las skills globales y del sistema de Codex tampoco forman parte de este repositorio.
-- **Verificación:** las tres carpetas contienen `SKILL.md` y se conservan las licencias correspondientes; Codex documenta `.agents/skills/` como ubicación de skills del proyecto. Gitleaks escaneó aproximadamente 1,79 MB de contenido y no encontró secretos. Se publicarán junto con los cambios y archivos nuevos del Cerebro.
+- **Verificación y publicación:** las tres carpetas contienen `SKILL.md` y se conservan las licencias correspondientes; Codex documenta `.agents/skills/` como ubicación de skills del proyecto. Gitleaks escaneó aproximadamente 1,79 MB de contenido y no encontró secretos. Los cambios y archivos nuevos se publicaron en `main` mediante el commit `06caa652b56634b00895206d0d9e7769e8821184`; se confirmó la lectura remota de los tres `SKILL.md`.
 
 ### 2026-12-10 — Se agregan herramientas de análisis de skills, memoria y acceso web
 
