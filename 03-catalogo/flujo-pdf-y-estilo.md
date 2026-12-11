@@ -29,7 +29,7 @@ Guía para otro chat cuando el usuario comparta PDFs y textos propios. El objeti
 
 ## 4. Uso opcional de Humanizer
 
-[Humanizer](https://github.com/blader/humanizer) es una skill MIT orientada a reducir patrones comunes de prosa generada por IA y declara compatibilidad con Codex. No crea por sí sola un perfil de la voz del usuario y el proyecto aclara que no está diseñado para evadir detectores de IA. Flujo sugerido: primero redactar con el perfil de voz; después, solo si se desea, usar Humanizer como una revisión opcional y comparar para que no borre el registro personal, el tono o datos exactos.
+[Humanizer](https://github.com/blader/humanizer) es una skill MIT instalada globalmente en Codex. Está orientada a reducir patrones comunes de prosa generada por IA; no crea por sí sola un perfil de la voz del usuario y no está diseñada para evadir detectores. Usarla como revisión opcional y comparar para que no borre el registro personal, el tono o datos exactos.
 
 ## Evaluación de steipete/agent-scripts
 
@@ -38,7 +38,7 @@ Guía para otro chat cuando el usuario comparta PDFs y textos propios. El objeti
 ## Estado de herramientas
 
 - MarkItDown: evaluado, no instalado según el registro actual; MCP también revisado y no instalado. Para una conversión puntual no hace falta conectar MCP si se dispone de CLI o herramienta de PDF.
-- Humanizer: candidato no instalado.
+- Humanizer: instalada globalmente; usar bajo demanda.
 - Perfil de voz: método de análisis asistido, no repositorio ni skill instalada.
 - Agent Scripts: consultado; analizador de voz no verificado.
 

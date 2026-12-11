@@ -48,6 +48,19 @@ Ubicación de cada archivo: `C:\Users\NAHUEL\.agents\skills\<nombre>\SKILL.md`.
 
 Estas skills son administradas por la instalación de Codex. No las copies a `.agents/skills/`; comprobá si están disponibles en la cuenta nueva.
 
+## Skills portables instaladas globalmente en `C:\Users\NAHUEL\.codex\skills`
+
+| Skill | Cuándo activarla |
+|---|---|
+| `frontend-design` | Al crear o rediseñar una interfaz. |
+| `humanizer` | Al revisar prosa para que suene más natural, preservando datos y sentido. |
+| `markdown-converter` | Cuando haya que convertir PDFs, documentos Office u otros formatos a Markdown; requiere `uvx` y descarga dependencias al primer uso. |
+| `self-improvement` | Cuando una tarea amerite registrar una corrección o aprendizaje estructurado. No instala hooks; en este Cerebro se prioriza el protocolo local y toda promoción requiere revisión. |
+
+Las copias de `frontend-design`, `humanizer` y `markdown-converter` están incluidas en `.agents/skills/` de este repositorio. `self-improvement` permanece solo en la instalación actual: su fuente no publica licencia de redistribución.
+
+Codex podrá seleccionar estas skills cuando la descripción coincida con la tarea. No se configuró activación por defecto ni ejecución al iniciar una sesión.
+
 ## Skill localizada en el proyecto Juan
 
 - `token-saver`: compacta el contexto de QUANTUM FX / INVICTUS TRADING OS y señala qué archivos inspeccionar para evitar leer el repositorio entero. Usarla para preguntas, cambios de código, revisiones de arquitectura o documentación de ese proyecto. Fuente: `C:\Users\NAHUEL\Documents\juan\junchito-el-botcito\.agents\skills\token-saver\SKILL.md`.

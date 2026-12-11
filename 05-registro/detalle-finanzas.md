@@ -25,6 +25,15 @@ No inventes valores faltantes. Si el dato puede haber quedado viejo, marcá la f
 - **Datos personales financieros agregados:** ninguno.
 - **Estado:** estructura creada; pendiente de que el usuario aporte información que quiera guardar.
 
+### 2026-12-10 — Se agregan tres proyectos de agentes e investigación financiera
+
+- **Motivo:** el usuario compartió tres repositorios de agentes/simulación y pidió pasarlos al área de Finanzas.
+- **Proyectos:** [TradingAgents](https://github.com/tauricresearch/tradingagents), [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) y [Financial Market Simulation](https://github.com/CharlesChan1996/Financial-market-simulation-using-ai-agent). Se agregaron a la ficha de finanzas y trading.
+- **Hallazgos:** TradingAgents en su README vigente presenta una CLI de investigación con agentes especializados y diferentes opciones de modelo; usar fuentes de datos adicionales puede requerir API/credenciales. FinRobot contiene generaciones/versiones distintas (educativa, web y desktop); las instalaciones requieren dependencias y acceso a modelos/datos. El simulador de CharlesChan es un prototipo de dos commits; el README indica que agentes técnico/fundamental son placeholders y que faltan pruebas.
+- **Límites:** se clasifican como investigación y simulación, no como recomendación de inversión ni sistema habilitado para operar. Ninguno fue instalado ni ejecutado; no se configuraron proveedores, API keys, feeds ni brokers.
+- **Ubicación:** [ficha Finanzas y trading](../03-catalogo/repositorios/finanzas-y-trading.md) e [índice](../03-catalogo/repositorios.md).
+- **Verificación:** lectura documental de los README públicos al 2026-12-10; no se descargó código ni se ejecutaron simulaciones.
+
 ## Relacionado
 
 - [Modo finanzas](../01-modos/finanzas.md)

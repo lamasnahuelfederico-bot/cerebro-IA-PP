@@ -12,9 +12,15 @@ Este índice orienta; no es una lista para instalar completa. Abrí solo la fich
 |---|---|---|
 | [Desarrollo y seguridad](repositorios/desarrollo-y-seguridad.md) | Semgrep, Gitleaks, Playwright, skills de diseño/programación, ECC | Analizar o desarrollar código |
 | [Modelos, contexto y memoria](repositorios/modelos-y-memoria.md) | FreeLLMAPI, OmniRoute, Headroom, MemPalace | Enrutamiento o gestión del contexto de modelos |
-| [Finanzas y trading](repositorios/finanzas-y-trading.md) | Anthropic Financial Services, SMC, ORB, QuantFutures, Lean | Investigación y backtesting aislados |
+| [Acceso web y social](repositorios/acceso-web-social.md) | Agent Reach | Leer contenido público o configurar conectores por plataforma |
+| [Finanzas y trading](repositorios/finanzas-y-trading.md) | Anthropic Financial Services, TradingAgents, FinRobot, simulador multiagente, SMC, ORB, QuantFutures, Lean | Investigación, simulación y backtesting aislados |
 | [YouTube y conocimiento](repositorios/youtube-y-conocimiento.md) | LLM Wikid, Fabric | Convertir material audiovisual en notas de estudio |
-| [Office y documentos](repositorios/office-y-documentos.md) | MRNote, antes MROffice | Revisar integración documental |
+| [Office y documentos](repositorios/office-y-documentos.md) | MRNote, LLM Council, conversión y estilo | Revisar documentos y planillas |
+| [Generación visual y 3D](repositorios/generacion-visual-y-3d.md) | Wan2GP, LivePortrait, Hunyuan3D-2 | Generación local audiovisual y modelos 3D |
+| [Drones y robótica](repositorios/drones-y-robotica.md) | ArduPilot | Firmware de autopiloto y simulación |
+| [Ingeniería inversa](repositorios/ingenieria-inversa.md) | Ghidra | Análisis autorizado de binarios |
+| [Agentes y control de escritorio](repositorios/agentes-y-control-de-escritorio.md) | Eigent, OSWorld, OSWorld-V2, Computer Control Agents | Orquestación multiagente y benchmarks GUI |
+| [Orquestación de equipos de agentes](repositorios/orquestacion-agentes.md) | Paperclip, documentación oficial y catálogo comunitario de plugins | Organizar agentes, tickets, permisos, presupuestos y rutinas |
 
 ## Guías y catálogos relacionados
 

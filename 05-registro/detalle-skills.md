@@ -2,6 +2,23 @@
 
 Este registro explica las incorporaciones y cambios. El catálogo indica qué existe; las instrucciones completas siguen en el `SKILL.md` o en la documentación original.
 
+### 2026-12-10 — Se agregan copias portables de tres skills al repositorio
+
+- **Motivo:** el usuario pidió que al clonar el repositorio en otra computadora también estén disponibles las skills, no solo sus nombres en el catálogo.
+- **Cambio:** se copiaron `frontend-design`, `humanizer` y `markdown-converter` a `.agents/skills/`, conservando archivos auxiliares y licencias Apache-2.0, MIT y CC0, respectivamente. Se actualizaron los catálogos para distinguir el contenido portable de las skills propias de una instalación de Codex.
+- **Límite:** `self-improvement` no se copió porque su repositorio fuente no publica licencia de redistribución. Las skills globales y del sistema de Codex tampoco forman parte de este repositorio.
+- **Verificación:** las tres carpetas contienen `SKILL.md` y se conservan las licencias correspondientes; Codex documenta `.agents/skills/` como ubicación de skills del proyecto. Gitleaks escaneó aproximadamente 1,79 MB de contenido y no encontró secretos. Se publicarán junto con los cambios y archivos nuevos del Cerebro.
+
+### 2026-12-10 — Se agregan herramientas de análisis de skills, memoria y acceso web
+
+- **SkillSpector:** se añadió a la guía de análisis como herramienta específica para revisar `SKILL.md`, carpetas, repositorios y ZIP antes de instalar skills; complementa Semgrep/Gitleaks, no los reemplaza. Apache-2.0. Quedó candidato prioritario pero no instalado. El modo LLM envía archivos elegibles al proveedor; `--no-llm` conserva el análisis del contenido local, mientras las consultas OSV envían coordenadas de dependencias si no se configura una base local. El README advierte de posible bloqueo de extensiones nativas bajo Windows Application Control; el Python local reportado previamente es 3.15.2, para el cual faltan ruedas YARA en PyPI.
+- **Claude-Mem:** memoria automática por hooks compatible según su README con Codex. Captura actividad de herramientas, genera observaciones mediante un observer/modelo, las guarda en SQLite e inyecta contexto en siguientes sesiones; cloud sync e imágenes tienen opciones de configuración. Apache-2.0; candidato no instalado. Requiere revisar qué se captura y a qué modelo/proveedor se envía antes de habilitarlo.
+- **Agent Reach:** CLI/adaptadores de lectura web y social; algunos canales usan cookies/sesiones de navegador. MIT; no instalado. Su documentación recomienda cuentas secundarias y hay un reporte de auditoría sobre extracción/persistencia amplia de cookies; verificar la versión y el alcance antes de configurar una plataforma.
+- **Caveman:** skill `$caveman` y proxy opcional para salida concisa/compresión reversible. MIT; candidato no instalado, porque puede cambiar el nivel de detalle y el estilo global.
+- **Free LLM API Resources:** se distingue el directorio comunitario de APIs gratuitas de la aplicación/router `tashfeenahmed/freellmapi` ya registrada. El repositorio de recursos no pudo abrirse directamente en esta revisión y no es una herramienta ejecutable confirmada; queda como lista por verificar.
+- **Ubicaciones:** [análisis de repositorios y skills](../03-catalogo/analisis-repositorios.md), [modelos/memoria](../03-catalogo/repositorios/modelos-y-memoria.md), [acceso web/social](../03-catalogo/repositorios/acceso-web-social.md), [catálogo de skills](../03-catalogo/skills.md).
+- **Fuentes:** [SkillSpector](https://github.com/NVIDIA/SkillSpector), [Claude-Mem](https://github.com/thedotmack/claude-mem), [Agent Reach](https://github.com/Panniantong/Agent-Reach), [reporte de cookies](https://github.com/Panniantong/Agent-Reach/issues/446), [Caveman](https://github.com/JuliusBrussee/caveman), [Free LLM API Resources](https://github.com/cheahjs/free-llm-api-resources). Consultadas el 2026-12-10.
+
 ### 2026-12-10 — Humanizer se agrega como candidata para revisión de textos
 
 - **Propósito:** reducir patrones comunes de prosa generada por IA en una pasada de edición.
@@ -130,3 +147,15 @@ Este registro explica las incorporaciones y cambios. El catálogo indica qué ex
 - **Propuestas de mejora:** definir propiedades Markdown comunes y escasas, una bandeja de captura con revisión y procedencia, y campos claros para puentes entre áreas.
 - **Verificación:** README y documentación de los repositorios consultados el 2026-12-09; sin instalaciones ni cambios en bóvedas externas.
 - **Fuentes y decisión por repositorio:** [ficha del ecosistema Obsidian](../03-catalogo/obsidian-ecosistema.md).
+
+### 2026-12-10 — Se instalan skills globales para uso bajo demanda
+
+- **Motivo:** el usuario pidió instalar skills y capacidades de agentes provenientes de los repositorios compartidos y conservarlas para tareas futuras.
+- **Skills instaladas:** `frontend-design` desde `anthropics/skills/skills/frontend-design`; `humanizer` desde `blader/humanizer`; `markdown-converter` desde `intellectronica/agent-skills/skills/markdown-converter`; y `self-improvement` portable desde `pskoett/pskoett-skills/skills/self-improvement`.
+- **Ubicación:** `C:\Users\NAHUEL\.codex\skills\<nombre>\SKILL.md`. Se confirmó que las cuatro carpetas y sus archivos `SKILL.md` existen tras ejecutar el instalador oficial de Codex.
+- **Activación:** quedan disponibles globalmente para que Codex las seleccione cuando la descripción coincida con la tarea. No se habilitaron hooks, MCP, procesos al inicio de sesión ni automatización de captura.
+- **Uso y límites:** `markdown-converter` invoca `uvx markitdown`; la primera ejecución descarga dependencias. `humanizer` es una revisión de prosa opcional y no crea un perfil de voz. `frontend-design` se usa al diseñar interfaces. `self-improvement` registra aprendizajes manualmente; en este Cerebro manda el protocolo local, y toda promoción a instrucciones requiere revisión. Su skill menciona recursos complementarios `self-healing` que no se instalaron.
+- **No instalado:** Playwright Skill quedó fuera porque el `SKILL.md` publicado presenta frontmatter YAML inválido; no se corrigió ni se ejecutó. Skill Evolver continúa sin verificarse. El repo `pskoett/self-improving-agent` del enlace original es OpenClaw; se instaló una skill portable separada del mismo autor, sin hooks. ECC conserva el rechazo del revisor automático para su combinación de hook persistente y MCP. Agentes/runtimes como Agent Zero, Letta, EvoAgentX, DSPy, TextGrad, Agent Reach y Claude-Mem no son skills portables o requieren servicios, credenciales, captura amplia o entornos separados; siguen documentados en sus fichas.
+- **Verificación:** se revisaron los encabezados de los cuatro `SKILL.md` instalados y el inventario de carpetas en `C:\Users\NAHUEL\.codex\skills`. No se ejecutaron las skills ni se probaron conversiones.
+- **Fuentes:** [Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design), [Humanizer](https://github.com/blader/humanizer), [Markdown Converter](https://github.com/intellectronica/agent-skills/tree/main/skills/markdown-converter), [skill portable Self-Improvement](https://github.com/pskoett/pskoett-skills/tree/main/skills/self-improvement), [repo original Self-Improving Agent](https://github.com/pskoett/self-improving-agent).
+- **Ubicación:** [catálogo](../03-catalogo/skills.md), [mapa Codex](../03-catalogo/skills-codex.md), [catálogo de evolución](../03-catalogo/evolucion-agentes.md) y [flujo PDF/estilo](../03-catalogo/flujo-pdf-y-estilo.md).

@@ -4,6 +4,22 @@ Usá este archivo para cambios en las reglas generales, estructura, modos, plant
 
 ## Historial
 
+### 2026-12-10 — Se cataloga Paperclip para orquestación multiagente
+
+- **Motivo:** conservar la referencia exacta de Paperclip y distinguir la aplicación principal, documentación oficial y catálogo comunitario.
+- **Cambio:** se creó la ficha [Orquestación de equipos de agentes](../03-catalogo/repositorios/orquestacion-agentes.md), se enlazó desde el índice de repositorios y desde el catálogo transversal de evolución.
+- **Hallazgos:** Paperclip es una aplicación Node.js/React que organiza agentes externos con tareas, organigrama, skills compartidas, gates de aprobación, gastos reportados y rutinas/heartbeats. Declara compatibilidad con Codex. `paperclip-docs` es documentación oficial; `awesome-paperclip` es una lista comunitaria y sus plugins requieren evaluación individual.
+- **Límites y estado:** no instalado ni conectado. Sus ejecuciones programadas pueden despertar agentes automáticamente y el corte por presupuesto puede retrasarse mientras se registra el uso o hay trabajo en curso. La ficha recomienda un entorno aislado, gasto bajo y acciones externas desactivadas o con aprobación.
+- **Verificación:** README principal, documentación oficial y lista comunitaria consultados el 2026-12-10; sin instalación ni pruebas.
+
+### 2026-12-10 — Se clasifican nuevos repositorios por área
+
+- **Motivo:** ordenar la tanda nueva de repositorios para no mezclar finanzas con video, drones, análisis de binarios y control de escritorio.
+- **Cambio:** se agregaron fichas separadas para generación visual/3D, drones/robótica, ingeniería inversa y agentes/control de escritorio; el índice ahora ubica cada tema por área. Los tres agentes de investigación financiera se incorporaron a la ficha de Finanzas y trading.
+- **Estado:** catálogo documental; ningún repositorio nuevo fue instalado o ejecutado. Se registraron requisitos y límites conocidos, incluido que `computer-control-agents` está deprecado y que OSWorld es un benchmark/entorno de evaluación.
+- **Ubicación:** índice [Repositorios evaluados](../03-catalogo/repositorios.md); fichas por [finanzas](../03-catalogo/repositorios/finanzas-y-trading.md), [video/3D](../03-catalogo/repositorios/generacion-visual-y-3d.md), [drones](../03-catalogo/repositorios/drones-y-robotica.md), [ingeniería inversa](../03-catalogo/repositorios/ingenieria-inversa.md) y [control de escritorio](../03-catalogo/repositorios/agentes-y-control-de-escritorio.md).
+- **Verificación:** README y páginas públicas consultados el 2026-12-10; sin instalación ni pruebas de software.
+
 ### 2026-12-10 — Se incorpora Harness² como referencia transversal con cambios controlados
 
 - **Motivo:** el usuario quiere que los agentes puedan mejorar con el uso en todas las áreas, sin que los cambios mezclen ni degraden las reglas del Cerebro.

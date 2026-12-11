@@ -12,6 +12,16 @@ Separar flujos institucionales de investigación de futuros. El registro de un r
 - **Límites:** el repositorio excluye asesoría financiera/legal/fiscal/contable y ejecución de operaciones.
 - **Licencia/estado:** Apache-2.0; evaluado, no instalado ni copiado como skills.
 
+## Agentes de investigación financiera
+
+| Proyecto | Función | Requisitos y límites |
+|---|---|---|
+| [TradingAgents](https://github.com/tauricresearch/tradingagents) | Aplicación CLI de investigación financiera con agente principal y especialistas en equity research, macro, cuantitativo y riesgo; el repositorio incluye skills de investigación y trazabilidad de fuentes. | Apache-2.0. La versión actual solicita un proveedor/modelo; Tauric y proveedores externos requieren credenciales, y proveedores autoalojados requieren una URL/modelo. No es una orden automática ni recomendación de inversión. No instalado. |
+| [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | Plataforma financiera multiagente con líneas distintas para análisis de equity, reportes y flujos educativos; la versión actual separa cómputo determinista y narración de LLM. | La versión Desktop más reciente requiere cuenta/API de modelo y datos externos; su binario publicado es para macOS Apple Silicon, mientras el uso desde fuente tiene otras rutas y dependencias. No ingresar claves ni datos privados en una instalación sin revisar flujo de datos. No instalado. |
+| [Financial Market Simulation using AI Agent](https://github.com/CharlesChan1996/Financial-market-simulation-using-ai-agent) | Simulador Python de mercado con agentes y resultados de portafolio para experimentación. | Prototipo pequeño: el README describe al agente aleatorio como funcional y los agentes técnico/fundamental como placeholders; indica que faltan pruebas. No usar para inferir desempeño real ni instalar como sistema de trading. Estado no instalado. |
+
+Estos tres repositorios son para investigación/simulación. Mantener los datos de mercado fechados y con fuente; evaluar por separado resultados de simulación, backtests e hipótesis antes de tomar decisiones.
+
 ## Investigación cuantitativa y futuros
 
 | Proyecto | Aporte declarado | Madurez y límites |
